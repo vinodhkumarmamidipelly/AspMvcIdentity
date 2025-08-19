@@ -315,6 +315,8 @@ namespace MVCInBuiltFeatures.Controllers
             {
                 UserManager.Dispose();
                 UserManager = null;
+                UserManager.Dispose();
+                UserManager = null;
             }
             base.Dispose(disposing);
         }

@@ -1,0 +1,59 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\AspMvcIdentity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC9DDC26-D46D-4CB6-B98C-8E5C6B9EE3E9}|MVCInBuiltFeatures\\MVCInBuiltFeatures.csproj|d:\\projects\\aspmvcidentity\\mvcinbuiltfeatures\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC9DDC26-D46D-4CB6-B98C-8E5C6B9EE3E9}|MVCInBuiltFeatures\\MVCInBuiltFeatures.csproj|solutionrelative:mvcinbuiltfeatures\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{99b8fa2f-ab90-4f57-9c32-949f146f1914}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1219,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Projects\\AspMvcIdentity\\MVCInBuiltFeatures\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MVCInBuiltFeatures\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Projects\\AspMvcIdentity\\MVCInBuiltFeatures\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MVCInBuiltFeatures\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:31:40.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
