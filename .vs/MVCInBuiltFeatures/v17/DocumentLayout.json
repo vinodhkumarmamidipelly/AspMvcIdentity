@@ -32,8 +32,12 @@
         },
         {
           "DockedWidth": 1219,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -42,7 +46,7 @@
               "RelativeDocumentMoniker": "MVCInBuiltFeatures\\Controllers\\AccountController.cs",
               "ToolTip": "D:\\Projects\\AspMvcIdentity\\MVCInBuiltFeatures\\Controllers\\AccountController.cs",
               "RelativeToolTip": "MVCInBuiltFeatures\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAACwBAAAAAAAAAAAqwDkBAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAABwBAAAAAAAAAAAgwDkBAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-19T07:31:40.061Z",
               "EditorCaption": ""
